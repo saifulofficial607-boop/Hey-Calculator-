@@ -1,0 +1,6 @@
+{
+  "name": "Advanced Calculator",
+  "description": "An advanced-level scientific and mathematical calculator featuring Programmer systems, Unit conversions, Formulas solvers, and local persistent SQLite calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
